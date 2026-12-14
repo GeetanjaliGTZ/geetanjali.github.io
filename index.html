@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geetanjali Sharma — AI/ML Researcher</title>
+<meta name="claude:search" content="A single-page personal academic website for a computer vision and biometrics researcher. Visitors read a short profile, research highlights, experience, awards, education and a full publication list with filters. White page, serif headings and cherry-red accents, like an online CV or researcher homepage.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141112);--soft:light-dark(#faf5f5,#1e191a);--ink:light-dark(#1f1d1d,#ece6e6);--mute:light-dark(#5d5757,#a9a0a0);--red:light-dark(#a4161a,#ff6b6f);--line:light-dark(#ead6d7,#3a2c2d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",Calibri,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Cambria,"Cambria Math",Georgia,"Times New Roman",serif;line-height:1.1;margin:0}
+h2{font-size:clamp(28px,4vw,38px);margin-bottom:28px;color:var(--ink)}
+h2::after{content:"";display:block;width:56px;height:3px;background:var(--red);margin-top:12px}
+a{color:var(--red)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+section{padding:72px 0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;height:60px}
+nav b{font-family:Cambria,Georgia,serif;font-size:19px;margin-right:auto;white-space:nowrap}
+nav b span{color:var(--red)}
+nav .links{display:flex;gap:18px;overflow-x:auto;scrollbar-width:none}
+nav .links a{color:var(--ink);text-decoration:none;font-size:15px;white-space:nowrap;padding:8px 0}
+nav .links a:hover{color:var(--red)}
+@media(max-width:760px){nav b{display:none}}
+</style>
+<nav><div class="wrap"><b>Geetanjali <span>Sharma</span></b><div class="links">
+<a href="#about">About</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#publications">Publications</a><a href="#awards">Awards</a><a href="#education">Education</a><a href="#contact">Contact</a></div></div></nav>
+
+<style>
+.hero{padding:70px 0 80px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,var(--soft),var(--bg))}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:56px;align-items:center}
+.hero h1{font-size:clamp(40px,6vw,64px);letter-spacing:.5px}
+.hero h1 span{color:var(--red)}
+.role{font-family:Cambria,Georgia,serif;font-style:italic;font-size:clamp(19px,2.2vw,23px);color:var(--mute);margin:14px 0 22px}
+.hero p{max-width:60ch;margin:0 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:1.5px solid var(--red);border-radius:999px;text-decoration:none;font-weight:600;font-size:15px}
+.btn.p{background:var(--red);color:#fff}
+.pic{justify-self:center;position:relative;width:min(340px,80vw);aspect-ratio:1}
+.pic img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:6px solid var(--bg);box-shadow:0 0 0 3px var(--red),0 24px 50px -20px rgba(120,10,15,.45)}
+.pic .tag{position:absolute;right:-6px;bottom:22px;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:14px;box-shadow:0 8px 20px -10px rgba(0,0,0,.3)}
+.pic .tag b{color:var(--red)}
+.facts{display:flex;flex-wrap:wrap;gap:34px;margin-top:38px}
+.facts div{font-size:14px;color:var(--mute)}
+.facts strong{display:block;font-family:Cambria,Georgia,serif;font-size:32px;color:var(--red);line-height:1.1}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr;gap:36px}.pic{order:-1}}
+</style>
+<header class="hero"><div class="wrap">
+<div>
+<h1>Geetanjali <span>Sharma</span></h1>
+<div class="role">AI/ML Researcher · Computer Vision · Foundation Models · Biometric Security</div>
+<p>Ph.D. researcher at IIT Mandi building deep learning systems that stay reliable in messy, real-world conditions — adapting foundation and diffusion models to iris and forehead biometrics, presentation-attack detection and fair, robust recognition. Currently a research intern at the SAFE Center, NTNU, Norway. Ph.D. thesis submission expected January 2027.</p>
+<div class="btns"><a class="btn p" href="#contact">Get in touch</a><a class="btn" href="#publications">Publications</a></div>
+<div class="facts">
+<div><strong>11</strong>peer-reviewed papers</div>
+<div><strong>2nd</strong>LivDet-Iris 2025</div>
+<div><strong>2</strong>international travel grants</div>
+</div>
+</div>
+<div class="pic"><img src="data:image/jpeg;base64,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" alt="Portrait of Geetanjali Sharma"><div class="tag">Open to <b>AI/ML roles</b></div></div>
+</div></header>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:56px}
+.about p{margin:0 0 16px}
+.skills h3{font-size:19px;margin:0 0 8px}
+.skills div{margin-bottom:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:14px;padding:5px 12px;border-radius:999px;background:var(--soft);border:1px solid var(--line)}
+@media(max-width:820px){.about{grid-template-columns:1fr;gap:30px}}
+</style>
+<section id="about"><div class="wrap">
+<h2>About</h2>
+<div class="about">
+<div>
+<p>My research asks a practical question: how do we make vision models trustworthy when the images are not? Biometric systems meet blurred phone photos, off-angle VR headset captures, near-infrared and visible sensors, and deliberate spoofing attacks. I design models that generalise across these conditions.</p>
+<p>My work spans <b>segmentation</b>, <b>recognition</b> and <b>presentation attack detection</b> for iris and forehead-crease biometrics. I adapt foundation models such as SAM and DINOv2 to data-scarce domains, use diffusion models for unsupervised attack detection, and study demographic bias in verification systems.</p>
+<p>Before my Ph.D., I built deep learning systems for agriculture — crop blight detection and on-device leaf classification on a Raspberry Pi. I am supervised by Dr. Aditya Nigam (IIT Mandi) and co-supervised by Dr. Raghavendra Ramachandra (NTNU, Norway), and I review for IEEE T-IFS and WACV.</p>
+</div>
+<div class="skills">
+<div><h3>Deep learning</h3><div class="chips"><span>CNNs</span><span>Vision Transformers</span><span>SAM</span><span>DINOv2</span><span>Diffusion models</span><span>Curriculum learning</span><span>Pseudo-labeling</span><span>Feature fusion</span></div></div>
+<div><h3>Computer vision</h3><div class="chips"><span>Segmentation</span><span>Recognition</span><span>Mask R-CNN</span><span>Domain generalisation</span><span>Fairness evaluation</span></div></div>
+<div><h3>Tools</h3><div class="chips"><span>Python</span><span>PyTorch</span><span>TensorFlow</span><span>Keras</span><span>TFLite</span><span>OpenCV</span><span>scikit-learn</span><span>MATLAB</span><span>LaTeX</span></div></div>
+</div>
+</div>
+</div></section>
+
+<style>
+#research{background:var(--soft);border-block:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:34px 44px}
+.item h3{font-size:21px;margin-bottom:8px}
+.item .v{font-size:13px;font-weight:700;color:var(--red);letter-spacing:.3px;margin-bottom:6px}
+.item p{margin:0;color:var(--mute);font-size:16px}
+</style>
+<section id="research"><div class="wrap">
+<h2>Research highlights</h2>
+<div class="grid" id="rgrid"></div>
+</div></section>
+
+<style>
+.tl{border-left:2px solid var(--line);margin-left:6px}
+.job{position:relative;padding:0 0 38px 30px}
+.job::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--red)}
+.job .when{font-size:14px;color:var(--red);font-weight:600}
+.job h3{font-size:22px;margin:4px 0 2px}
+.job .org{color:var(--mute);font-style:italic;margin-bottom:8px}
+.job ul{margin:0;padding-left:20px}
+.job li{margin-bottom:4px}
+</style>
+<section id="experience"><div class="wrap">
+<h2>Experience</h2>
+<div class="tl">
+<div class="job"><div class="when">Aug 2026 – Jan 2027</div><h3>Research Intern — SAFE Center</h3><div class="org">Norwegian University of Science and Technology (NTNU), Gjøvik, Norway</div>
+<ul><li>Developing deep learning methods for biometric presentation attack detection that generalise across acquisition conditions.</li><li>Leading a study on generalisable representations for forehead PAD (manuscript in preparation for IEEE T-BIOM).</li></ul></div>
+<div class="job"><div class="when">Feb 2020 – Present · thesis submission Jan 2027</div><h3>Ph.D. Research Scholar</h3><div class="org">Indian Institute of Technology Mandi</div>
+<ul><li>Research on frontal and VR iris and forehead-crease segmentation, recognition and presentation attack detection.</li><li>Teaching Assistant for Deep Learning, Advanced Deep Learning, Machine Learning, Artificial Intelligence, Data Science I–III, Data Structures &amp; Algorithms, Python, and IWADL workshops.</li><li>Reviewer for IEEE Transactions on Information Forensics and Security (T-IFS) and WACV.</li></ul></div>
+<div class="job"><div class="when">2019 – 2020</div><h3>Project Associate</h3><div class="org">Arnetta Technology</div>
+<ul><li>Built a CNN-based tomato leaf classifier (AlexNet, VGG16, ResNet-50) and deployed it on Raspberry Pi 3 with TensorFlow Lite.</li></ul></div>
+<div class="job"><div class="when">2018 – 2020</div><h3>Project Associate</h3><div class="org">FarmarZone, IIT Mandi</div>
+<ul><li>Developed an automated blight disease detection model using ResNet-50 and Mask R-CNN in TensorFlow 2.0.</li></ul></div>
+</div>
+</div></section>
+
+<style>
+#publications{background:var(--soft);border-block:1px solid var(--line)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.filters button{font:inherit;font-size:15px;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{border-color:var(--red);background:var(--red);color:#fff}
+.filters button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+ol.pubs{list-style:none;margin:0;padding:0;counter-reset:p}
+ol.pubs li{position:relative;padding:14px 0 14px 54px;border-bottom:1px solid var(--line)}
+ol.pubs li::before{counter-increment:p;content:"[" counter(p) "]";position:absolute;left:0;top:14px;color:var(--red);font-weight:700}
+ol.pubs li .yr{display:inline-block;font-size:12px;font-weight:700;color:var(--red);border:1px solid var(--line);border-radius:999px;padding:0 9px;margin-left:6px;vertical-align:2px}
+.ms{margin-top:44px}
+.ms h3{font-size:22px;margin-bottom:10px}
+</style>
+<section id="publications"><div class="wrap">
+<h2>Publications</h2>
+<div class="filters" id="filt"></div>
+<ol class="pubs" id="plist"></ol>
+<div class="ms"><h3>Manuscripts under review &amp; in preparation</h3><ol class="pubs" id="mlist"></ol></div>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:56px}
+.aw{display:flex;gap:18px;padding:14px 0;border-bottom:1px solid var(--line)}
+.aw .big{font-family:Cambria,Georgia,serif;font-size:28px;color:var(--red);min-width:84px;line-height:1.1}
+.aw b{display:block}
+.aw span{color:var(--mute);font-size:15px}
+.conf{margin-top:24px;color:var(--mute);font-size:15px}
+.ed{padding:14px 0;border-bottom:1px solid var(--line)}
+.ed .when{font-size:14px;color:var(--red);font-weight:600}
+.ed h3{font-size:20px;margin:3px 0}
+.ed span{color:var(--mute);font-size:15px}
+</style>
+<section><div class="wrap two">
+<div id="awards"><h2>Awards</h2>
+<div class="aw"><div class="big">2nd</div><div><b>Iris Liveness Detection Competition (LivDet-Iris)</b><span>IJCB 2025 — the 2025 edition</span></div></div>
+<div class="aw"><div class="big">$1,000</div><div><b>IEEE/IAPR Travel Grant</b><span>IAPR/IEEE Winter School on Biometrics 2025, China</span></div></div>
+<div class="aw"><div class="big">$600</div><div><b>DEI Travel Grant</b><span>For presenting an accepted paper at IJCB 2025, Japan</span></div></div>
+<p class="conf"><b style="color:var(--ink)">Conferences &amp; workshops attended:</b> ICVGIP (IIT Gandhinagar 2022, IIT Ropar 2023), IWADL (BITS Pilani 2023), NCVPRIPG (IIT Jodhpur 2023; 2024), CHBGR 2023, IEEE WSB (China 2025), IJCB (Japan 2025), AIFB (India 2025).</p>
+</div>
+<div id="education"><h2>Education</h2>
+<div class="ed"><div class="when">2020 – expected submission Jan 2027</div><h3>Ph.D., Indian Institute of Technology Mandi</h3><span>Coursework: Deep Learning &amp; its Applications, Advanced Topics in Deep Learning, Computer Vision, Pattern Recognition, Data Mining for Decision Making</span></div>
+<div class="ed"><div class="when">2016 – 2018</div><h3>M.E., Computer Science and Engineering</h3><span>NITTTR Chandigarh · CGPA 7.75</span></div>
+<div class="ed"><div class="when">2012 – 2015</div><h3>B.Tech., Computer Science and Engineering</h3><span>HPTU Hamirpur · 75%</span></div>
+</div>
+</div></section>
+
+<style>
+#contact{background:var(--red);color:#fff;text-align:center}
+#contact h2{color:#fff}#contact h2::after{background:#fff;margin-inline:auto}
+#contact p{max-width:56ch;margin:0 auto 26px;opacity:.92}
+.cl{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 28px;font-size:16px}
+.cl a,.cl span{color:#fff}
+footer{text-align:center;font-size:13px;color:var(--mute);padding:22px}
+</style>
+<section id="contact"><div class="wrap">
+<h2>Contact</h2>
+<p>I'm looking for AI/ML research scientist, applied scientist and computer vision engineer roles from early 2027. I'd be glad to hear from you.</p>
+<div class="cl">
+<a href="mailto:geetanjalisharma546@gmail.com">geetanjalisharma546@gmail.com</a>
+<a href="mailto:d19062@students.iitmandi.ac.in">d19062@students.iitmandi.ac.in</a>
+<span>+91-9418342870</span>
+<a href="https://github.com/geetanjaliGTZ">GitHub: geetanjaliGTZ</a>
+<a href="https://www.linkedin.com/in/geetanjalisharma07">LinkedIn: geetanjalisharma07</a>
+</div>
+</div></section>
+<footer>© 2026 Geetanjali Sharma · IIT Mandi</footer>
+
+<script>
+{
+const R=[
+['Diffusion models','Diff-IrisPAD','Learns what genuine iris images look like with a diffusion model, so attacks can be detected without any labelled attack data.','IJCB 2026'],
+['Foundation models','VREyeSAM','Adapts the Segment Anything foundation model, with an uncertainty-weighted loss, to segment off-angle irises captured inside VR headsets.','IJCB 2025'],
+['Robust segmentation','FISNET','A learnable fusion network for iris segmentation that holds up across near-infrared and visible-light sensors.','IEEE Access 2025'],
+['Attack detection','DINOv2 for iris PAD','Fine-tuned DINOv2 and ResNet-50 for iris liveness detection; the approach placed 2nd at LivDet-Iris 2025.','AIFB 2026'],
+['Forehead biometrics','Forehead-crease recognition','Feature-fusion, spatio-temporal and foundation-model approaches to verifying people from forehead creases, plus ROI localisation under real-world degradation.','FUSION · CVIP · IWBF · WACVW'],
+['Responsible AI','Bias in iris verification','Measured how iris pigmentation drives performance gaps in visible-light iris verification systems.','ICPR 2024']
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('rgrid').innerHTML=R.map(r=>`<div class="item"><div class="v">${esc(r[0])} · ${esc(r[3])}</div><h3>${esc(r[1])}</h3><p>${esc(r[2])}</p></div>`).join('');
+
+const ME='<b>Geetanjali Sharma</b>';
+const P=[
+['c',2027,', G. Jaswal, A. Nigam, and R. Ramachandra','Forehead ROI Localization under Real-World Imaging Degradations via Cross-View Pseudo-Labeling','2027 IEEE/CVF Winter Conference on Applications of Computer Vision Workshops (WACVW). (Accepted for publication).'],
+['c',2026,', H. Yadav, T. Deshpande, S. Ashwani, A. Nigam, and R. Ramachandra','Diff-IrisPAD: Modeling Bona Fide Iris Distributions for Unsupervised Presentation Attack Detection','2026 IEEE International Joint Conference on Biometrics (IJCB). (Accepted for publication).'],
+['c',2026,', A. Jain, D. Nagaich, A. Nigam, and R. Ramachandra','Balancing Foundation Models and Trait-Specific Learning for Forehead-Crease Recognition','International Conference on Computer Vision and Image Processing (CVIP), 2026. (Accepted for publication).'],
+['c',2026,', G. Jaswal, A. Nigam, and R. Ramachandra','Seeing the Lines: Learning Discriminative Forehead Crease Patterns via Feature Fusion','in Proceedings of the 29th International Conference on Information Fusion (FUSION), 2026, pp. 1–8.'],
+['c',2026,', S. Ashwani, G. Jaswal, A. Nigam, and R. Ramachandra','Towards Robust Iris Presentation Attack Detection via Fine-Tuned DINOv2 and ResNet-50 Models','in AI for Forensics and Biometric Applications (AIFB), 2026.'],
+['j',2025,', G. Jaswal, A. Nigam, and R. Ramachandra','FISNET: A Learnable Fusion-Based Iris Segmentation Network Improving Robustness Across NIR and VIS Modalities','IEEE Access, vol. 13, pp. 101472–101490, 2025.'],
+['c',2025,', G. Jaswal, A. Nigam, and R. Ramachandra','CLRecogEye: Curriculum Learning Towards Exploiting Convolution Features for Dynamic Iris Recognition','in International Symposium on Visual Computing (ISVC), Springer Nature Switzerland, 2025, pp. 168–179.'],
+['c',2025,', D. Nagaich, G. Jaswal, A. Nigam, and R. Ramachandra','VREyeSAM: Virtual Reality Non-Frontal Iris Segmentation Using Foundational Model with Uncertainty Weighted Loss','in 2025 IEEE International Joint Conference on Biometrics (IJCB), 2025, pp. 1–9.'],
+['c',2024,', A. Tandon, G. Jaswal, A. Nigam, and R. Ramachandra','Impact of Iris Pigmentation on Performance Bias in Visible Iris Verification Systems: A Comparative Study','in International Conference on Pattern Recognition (ICPR), Springer Nature Switzerland, 2024, pp. 343–356.'],
+['c',2024,', G. Jaswal, A. Nigam, and R. Ramachandra','FH-SSTNet: Forehead Creases Based User Verification Using Spatio-Spatial Temporal Network','in 2024 12th International Workshop on Biometrics and Forensics (IWBF), IEEE, 2024, pp. 1–6.'],
+['c',2019,' and C. R. Krishna','Texture Based Image Species Classification with Deep Convolutional Neural Network','in 2019 IEEE 5th International Conference for Convergence in Technology (I2CT), IEEE, 2019, pp. 1–5.']
+];
+const M=[
+[' et al.','Forehead Biometric Verification Under Heterogeneous Mobile Imaging Conditions: An Information-Theoretic Analysis','Submitted to Computer Vision and Image Understanding (CVIU), Elsevier, November 2026.'],
+[' et al.','Learning Generalizable Representations for Forehead Presentation Attack Detection under Diverse Acquisition Conditions','Manuscript in preparation for submission to IEEE Transactions on Biometrics, Behavior, and Identity Science (T-BIOM).']
+];
+const li=(a,t,v,y)=>`<li>${ME}${esc(a)}, “<i>${esc(t)}</i>,” ${esc(v)}${y?` <span class="yr">${y}</span>`:''}</li>`;
+const F=[['all','All (11)'],['j','Journal'],['c','Conference & workshop']];
+let cur='all';
+const filt=document.getElementById('filt'),pl=document.getElementById('plist');
+function draw(){
+  filt.innerHTML=F.map(f=>`<button data-f="${f[0]}" aria-pressed="${f[0]===cur}">${esc(f[1])}</button>`).join('');
+  pl.innerHTML=P.filter(p=>cur==='all'||p[0]===cur).map(p=>li(p[2],p[3],p[4],p[1])).join('');
+}
+filt.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.f;draw();});
+draw();
+document.getElementById('mlist').innerHTML=M.map(m=>li(m[0],m[1],m[2])).join('');
+}
+</script>
+</body>
+</html>
